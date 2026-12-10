@@ -36,9 +36,9 @@ A multi-agent orchestration system for Claude Code that I built. Hand it a pile 
 My own setup, built in my own time. From my phone I hand jobs to my ChatGPT assistant; Claude Code picks them up, runs each one through the same software factory, and the answer comes back to my phone. Anything that needs my yes waits for it. [Watch it play on george595.dev →](https://george595.dev/#ai)
 
 <a href="https://george595.dev/#ai"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/ai-setup.png" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/ai-setup-light.png" />
-  <img src="./assets/ai-setup.png" width="100%" alt="How I use AI: from my phone I ask Dots, my ChatGPT assistant. It posts the job on a job board and pings a relay on my server, which fires a Claude Code trigger. A small Haiku dispatcher claims the job, the coordinator picks the model (Sonnet, Opus or Fable) and starts one work thread per job. The thread runs the software factory: start, prior art, spec, third eye, build, security, review, land, steward, report. At land it asks whether the change needs me: yes waits for my typed yes, no merges itself. The result goes back on the board, a wake mail wakes Dots, and the answer comes back to my phone." />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ai-setup.gif" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/ai-setup-light.gif" />
+  <img src="./assets/ai-setup.gif" width="100%" alt="How I use AI: from my phone I ask Dots, my ChatGPT assistant. It posts the job on a job board and pings a relay on my server, which fires a Claude Code trigger. A small Haiku dispatcher claims the job, the coordinator picks the model (Sonnet, Opus or Fable) and starts one work thread per job. The thread runs the software factory: start, prior art, spec, third eye, build, security, review, land, steward, report. At land it asks whether the change needs me: yes waits for my typed yes, no merges itself. The result goes back on the board, a wake mail wakes Dots, and the answer comes back to my phone." />
 </picture></a>
 
 ## 📈 Merton mix
