@@ -53,11 +53,11 @@ The system that runs my own crypto, every night, on its own. A valuation signal 
 
 ## Also built
 
-**Glasswork UI**: the React component kit and app template I build with. Two skins, light and dark, and an assistant that acts through the app.
+**Glassyard**: the React component kit and app template I build with. Two skins, light and dark, and an assistant that acts through the app.
 
-<a href="https://github.com/George-595/glasswork-ui"><img src="./assets/glasswork.webp" width="100%" alt="A Glasswork UI dashboard crystallising out of frost as its data arrives." /></a>
+<a href="https://github.com/George-595/glassyard"><img src="./assets/glassyard.webp" width="100%" alt="A Glassyard dashboard crystallising out of frost as its data arrives." /></a>
 
-<a href="https://github.com/George-595/glasswork-ui"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/link-glasswork-light.svg" /><img src="./assets/link-glasswork.svg" height="38" alt="Glasswork UI repository" /></picture></a>
+<a href="https://github.com/George-595/glassyard"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/link-glassyard-light.svg" /><img src="./assets/link-glassyard.svg" height="38" alt="Glassyard repository" /></picture></a>
 
 I volunteer for **Furniture Friends**, a local furniture charity, and built and maintain their AI-powered inventory management system.
 
